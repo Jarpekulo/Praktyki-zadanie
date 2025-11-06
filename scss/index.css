@@ -1,0 +1,48 @@
+body {
+  background-color: #1e2124;
+}
+
+h1 {
+  color: white;
+  text-align: center;
+  font-size: 70px;
+}
+
+nav {
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding-right: 30px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.gallery {
+  margin: auto;
+  width: 1000px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.gallery img {
+  margin: 10px;
+  width: 250px;
+  height: 250px;
+}
+
+.gallery .tekst {
+  color: rgba(255, 255, 255, 0.918);
+  text-align: center;
+}
+
+.gallery p {
+  color: rgba(156, 156, 156, 0.651);
+  text-align: center;
+}
